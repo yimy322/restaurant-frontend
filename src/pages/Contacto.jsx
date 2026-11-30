@@ -35,16 +35,16 @@ function Contacto() {
   }, []);
 
   return (
-    <section class="contact-section container">
-      <div class="section-intro">
-        <span class="eyebrow">Visítanos</span>
-        <h1 class="section-title">Contacto</h1>
+    <section className="contact-section container">
+      <div className="section-intro">
+        <span className="eyebrow">Visítanos</span>
+        <h1 className="section-title">Contacto</h1>
       </div>
 
-      <div class="contact-content">
-        <ul class="contact-list">
-          <li class="contact-item">
-            <span class="contact-icon" aria-hidden="true"></span>
+      <div className="contact-content">
+        <ul className="contact-list">
+          <li className="contact-item">
+            <span className="contact-icon" aria-hidden="true"></span>
             <div>
               <h3>Dirección</h3>
               <p>Av. El Sol 235, San Juan de Lurigancho, Lima, Perú.</p>
@@ -61,8 +61,8 @@ function Contacto() {
               ))}
             </div>
           </li>
-          <li class="contact-item">
-            <span class="contact-icon" aria-hidden="true"></span>
+          <li className="contact-item">
+            <span className="contact-icon" aria-hidden="true"></span>
             <div>
               <h3>Teléfono</h3>
               <p>+51 987 654 321</p>
@@ -70,8 +70,8 @@ function Contacto() {
           </li>
         </ul>
 
-        <div class="contact-map">
-          <div class="map-placeholder">
+        <div className="contact-map">
+          <div className="map-placeholder">
             <iframe
               title="Ubicación UTP San Juan de Lurigancho"
               src="https://www.google.com/maps?q=UTP+Av.+El+Sol+235+San+Juan+de+Lurigancho+Lima+Peru&output=embed"
